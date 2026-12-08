@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Basic and premium content resource list UI built with HTML, CSS and JavaScript.">
+<title>Content List UI Upgrade</title><link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <h1>CONTENT LIST UI UPGRADE</h1>
+    <p>HTML | CSS</p>
+  </header>
+
+  <section class="comparison" aria-label="Basic and premium resource list comparison">
+    <article class="content-card basic-card">
+      <div class="card-content">
+        <div class="card-header"><h2>Our Resources</h2></div>
+        <ul class="resource-list basic-list">
+          <li><a href="#getting-started" data-resource="Getting Started"><span class="dot"></span><span>Getting Started</span></a></li>
+          <li><a href="#ui-components" data-resource="UI Components"><span class="dot"></span><span>UI Components</span></a></li>
+          <li><a href="#design-systems" data-resource="Design Systems"><span class="dot"></span><span>Design Systems</span></a></li>
+          <li><a href="#templates-kits" data-resource="Templates & Kits"><span class="dot"></span><span>Templates &amp; Kits</span></a></li>
+          <li><a href="#code-examples" data-resource="Code Examples"><span class="dot"></span><span>Code Examples</span></a></li>
+          <li><a href="#animation-library" data-resource="Animation Library"><span class="dot"></span><span>Animation Library</span></a></li>
+          <li><a href="#accessibility-guide" data-resource="Accessibility Guide"><span class="dot"></span><span>Accessibility Guide</span></a></li>
+          <li><a href="#performance-guide" data-resource="Performance Guide"><span class="dot"></span><span>Performance Guide</span></a></li>
+          <li><a href="#best-practices" data-resource="Best Practices"><span class="dot"></span><span>Best Practices</span></a></li>
+          <li><a href="#community-resources" data-resource="Community Resources"><span class="dot"></span><span>Community Resources</span></a></li>
+        </ul>
+      </div>
+      <div class="card-footer basic-footer">10 Resources Included</div>
+    </article>
+
+    <article class="content-card premium-card">
+      <div class="card-content">
+        <div class="card-header">
+          <h2>Our Resources</h2>
+          <p>Level up your skills</p>
+        </div>
+        <ul class="resource-list premium-list">
+          <li><a href="#getting-started" data-resource="Getting Started"><span class="dot"></span><span>Getting Started</span></a></li>
+          <li><a href="#ui-components" data-resource="UI Components"><span class="dot"></span><span>UI Components</span></a></li>
+          <li><a href="#design-systems" data-resource="Design Systems"><span class="dot"></span><span>Design Systems</span></a></li>
+          <li><a href="#templates-kits" data-resource="Templates & Kits"><span class="dot"></span><span>Templates &amp; Kits</span></a></li>
+          <li><a href="#code-examples" data-resource="Code Examples"><span class="dot"></span><span>Code Examples</span></a></li>
+          <li><a href="#animation-library" data-resource="Animation Library"><span class="dot"></span><span>Animation Library</span></a></li>
+          <li><a href="#accessibility-guide" data-resource="Accessibility Guide"><span class="dot"></span><span>Accessibility Guide</span></a></li>
+          <li><a href="#performance-guide" data-resource="Performance Guide"><span class="dot"></span><span>Performance Guide</span></a></li>
+          <li><a href="#best-practices" data-resource="Best Practices"><span class="dot"></span><span>Best Practices</span></a></li>
+          <li><a href="#community-resources" data-resource="Community Resources"><span class="dot"></span><span>Community Resources</span></a></li>
+        </ul>
+      </div>
+      <div class="card-footer premium-footer"><span class="check">✓</span><span>10 Resources Included</span></div>
+    </article>
+  </section>
+
+  <section class="code-preview" aria-label="HTML and CSS source code preview">
+    <div class="code-window">
+      <div class="window-bar"><i></i><i></i><i></i><span>HTML</span></div>
+      <pre><code>&lt;section class="content-card premium-card"&gt;
+  &lt;div class="card-header"&gt;
+    &lt;h2&gt;Our Resources&lt;/h2&gt;
+    &lt;p&gt;Level up your skills&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;ul class="premium-list"&gt;
+    &lt;li&gt;&lt;a href="#"&gt;Getting Started&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="#"&gt;UI Components&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="#"&gt;Design Systems&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="#"&gt;Templates &amp; Kits&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="#"&gt;Code Examples&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="#"&gt;Animation Library&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="#"&gt;Accessibility Guide&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="#"&gt;Performance Guide&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="#"&gt;Best Practices&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="#"&gt;Community Resources&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+  &lt;div class="card-footer"&gt;
+    ✓ 10 Resources Included
+  &lt;/div&gt;
+&lt;/section&gt;</code></pre>
+    </div>
+    <div class="code-window">
+      <div class="window-bar"><i></i><i></i><i></i><span>CSS</span></div>
+      <pre><code>.premium-list { list-style: none; }
+.premium-list li {
+  position: relative;
+  transition: all .3s ease;
+  border-bottom: 1px solid #dfe5f1;
+}
+.premium-list a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 15px;
+  color: #171923;
+  text-decoration: none;
+}
+.premium-list li:hover {
+  background: #f8f9ff;
+  border-bottom-color: #6924d9;
+}
+.premium-list li:hover .dot {
+  transform: scale(1.4);
+  box-shadow: 0 0 0 5px rgba(132, 54, 240, .12),
+    0 4px 12px rgba(105, 28, 230, .3);
+}
+.premium-footer {
+  background: linear-gradient(90deg,
+    #8b20ed, #4d0bdc);
+  color: white;
+}</code></pre>
+    </div>
+  </section>
+
+  <p class="hint" aria-live="polite">SELECT OR HOVER OVER A RESOURCE TO PREVIEW IT</p>
+  <footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+</main>
+<script src="js/app.js"></script>
+</body></html>
